@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A portfolio of Roblox games and research on language models and physics problem solving.">
+  <title>Portfolio — BOCK134</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #faf9f6;
+      --ink: #292a27;
+      --muted: #65665f;
+      --line: #deded5;
+      --link: #31596c;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 17px/1.7 Georgia, "Times New Roman", serif;
+    }
+    a { color: var(--link); text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--link); outline-offset: 5px; }
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 20px;
+      padding: 8px 14px;
+      background: var(--paper);
+    }
+    .skip-link:focus { top: 10px; }
+    .layout {
+      display: grid;
+      grid-template-columns: 200px minmax(0, 720px);
+      gap: 64px;
+      max-width: 1080px;
+      margin: 64px auto;
+      padding: 0 32px;
+    }
+    aside {
+      position: sticky;
+      top: 48px;
+      align-self: start;
+      border-right: 1px solid var(--line);
+      padding-right: 24px;
+      font: 14px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .identity { margin: 0 0 2px; font-size: 16px; font-weight: 600; }
+    .aside-note { margin: 0 0 38px; color: var(--muted); }
+    .nav-label { margin: 0 0 12px; color: var(--muted); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+    nav ol { list-style: none; padding: 0; margin: 0; }
+    nav li + li { margin-top: 15px; }
+    nav a { display: block; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .github-link { display: inline-block; margin-top: 38px; }
+    h1, h2, h3 { font-weight: 400; line-height: 1.25; }
+    h1 { margin: 0 0 12px; font-size: 42px; letter-spacing: -.025em; }
+    .intro { margin: 0; color: var(--muted); }
+    .page-header { padding-bottom: 38px; border-bottom: 1px solid var(--line); }
+    .project { padding: 38px 0 42px; border-bottom: 1px solid var(--line); }
+    .project h2 { margin: 0 0 13px; font-size: 29px; scroll-margin-top: 40px; }
+    .project-number {
+      display: block;
+      margin-bottom: 9px;
+      color: var(--muted);
+      font: 12px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      letter-spacing: .05em;
+    }
+    .metadata {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px 25px;
+      margin: 0 0 23px;
+      color: var(--muted);
+      font: 13px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .metadata div { display: flex; gap: 6px; }
+    .metadata dt { font-weight: 600; }
+    .metadata dd { margin: 0; }
+    p { margin: 0 0 16px; }
+    .previews { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 25px; }
+    figure { min-width: 0; margin: 0; }
+    .previews img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--line);
+      background: white;
+    }
+    figcaption {
+      margin-top: 7px;
+      color: var(--muted);
+      font: 12px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .paper-title { font-style: italic; }
+    .research-details {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      align-items: start;
+      gap: 28px;
+      margin: 26px 0 22px;
+    }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    caption { margin-bottom: 10px; text-align: left; font-size: 16px; }
+    th, td { padding: 10px 0; border-bottom: 1px solid var(--line); text-align: left; }
+    th { color: var(--muted); font-weight: 400; font-size: 12px; }
+    th:last-child, td:last-child { padding-left: 14px; text-align: right; white-space: nowrap; }
+    .research-details img { display: block; width: 100%; height: auto; border: 1px solid var(--line); background: white; }
+    .research-note { margin-top: 14px; color: var(--muted); font-size: 14px; }
+    .project-links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-bottom: 0; font-size: 15px; }
+    footer { padding-top: 22px; color: var(--muted); font-size: 13px; }
+    .image-preview { display: block; cursor: zoom-in; }
+    body.image-open { overflow: hidden; }
+    .image-viewer {
+      width: max-content;
+      max-width: calc(100vw - 32px);
+      max-height: calc(100vh - 32px);
+      max-height: calc(100dvh - 32px);
+      margin: auto;
+      padding: 16px;
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--ink);
+    }
+    .image-viewer::backdrop { background: rgb(0 0 0 / 80%); }
+    .viewer-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 12px;
+      font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .viewer-close {
+      min-height: 40px;
+      padding: 6px 12px;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: inherit;
+      font: inherit;
+      cursor: pointer;
+    }
+    .viewer-image {
+      display: block;
+      width: auto;
+      height: auto;
+      max-width: 100%;
+      max-height: calc(100vh - 160px);
+      max-height: calc(100dvh - 160px);
+      margin: auto;
+      object-fit: contain;
+    }
+    .viewer-caption {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font: 13px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    @media (max-width: 760px) {
+      .layout { grid-template-columns: 1fr; gap: 32px; margin: 28px auto; padding: 0 22px; }
+      aside { position: static; border-right: 0; border-bottom: 1px solid var(--line); padding: 0 0 24px; }
+      .aside-note { margin-bottom: 20px; }
+      nav li + li { margin-top: 8px; }
+      .github-link { margin-top: 18px; }
+      h1 { font-size: 35px; }
+      .project h2 { font-size: 26px; scroll-margin-top: 20px; }
+    }
+    @media (max-width: 480px) {
+      .previews, .research-details { grid-template-columns: 1fr; }
+      .research-details figure { max-width: 300px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+    @media print {
+      body { background: white; color: black; font-size: 12pt; }
+      .layout { display: block; margin: 0; padding: 0; max-width: none; }
+      aside, .skip-link, .image-viewer { display: none; }
+      .image-viewer::backdrop { display: none; }
+      .project { break-inside: avoid; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to projects</a>
+  <div class="layout">
+    <aside>
+      <p class="identity">BOCK134</p>
+      <p class="aside-note">Game development &amp; research</p>
+      <nav aria-label="Projects">
+        <p class="nav-label">On this page</p>
+        <ol>
+          <li><a href="#research">Research project</a></li>
+          <li><a href="#damage-detected">Damage Detected</a></li>
+          <li><a href="#obby">Obby but with abilities</a></li>
+        </ol>
+      </nav>
+      <a class="github-link" href="https://github.com/BOCK134">GitHub</a>
+    </aside>
+
+    <main id="main">
+      <header class="page-header">
+        <h1>Selected projects</h1>
+        <p class="intro">Two Roblox games and a study of language models.</p>
+      </header>
+
+      <section class="project" aria-labelledby="research">
+        <span class="project-number">01 / RESEARCH</span>
+        <h2 id="research">Physics problem solving with language models</h2>
+        <dl class="metadata">
+          <!-- GitHub's repository creation date; the study's start date is not specified. -->
+          <div><dt>Repository created</dt><dd><time datetime="2026-09-19">19 September 2026</time></dd></div>
+          <div><dt>Authors</dt><dd>Sergei Mironichev &amp; Igor Obolensky</dd></div>
+        </dl>
+        <p class="paper-title">
+          Is there a way to improve language models accuracy in solving physics
+          problems in Russian and English languages?
+        </p>
+        <p>
+          A study of how prompt wording affects language models solving school-level
+          physics problems. We tested 21 models on 25 problems in Russian and English,
+          comparing original textbook statements, simplified Given/Find statements,
+          and original statements accompanied by solved examples.
+        </p>
+        <p>
+          The original statements produced the highest overall numerical accuracy.
+          Adding structure or worked examples did not improve accuracy overall.
+          The repository includes the paper, experiment notebooks, and results.
+        </p>
+        <div class="research-details">
+          <div>
+            <table>
+              <caption>Overall numerical accuracy</caption>
+              <thead><tr><th scope="col">Prompt format</th><th scope="col">Accuracy</th></tr></thead>
+              <tbody>
+                <tr><td>Original statement</td><td>38.7%</td></tr>
+                <tr><td>Simplified Given/Find</td><td>26.3%</td></tr>
+                <tr><td>With solved examples</td><td>34.5%</td></tr>
+              </tbody>
+            </table>
+            <p class="research-note">
+              English-source problems scored higher, but the two problem sets differed
+              in difficulty, so the gap cannot be attributed to language alone.
+            </p>
+          </div>
+          <figure>
+            <a class="image-preview" href="assets/research-paper.jpg" aria-label="Enlarge the research paper preview">
+              <img src="assets/research-paper.jpg" alt="First page of the published paper, showing its title, authors, and abstract" width="612" height="792" loading="lazy">
+            </a>
+            <figcaption>Title page of the published paper.</figcaption>
+          </figure>
+        </div>
+        <p class="project-links">
+          <a href="https://github.com/BOCK134/Physics_problems_solving_methods">Code &amp; data on GitHub</a>
+          <a href="https://github.com/BOCK134/Physics_problems_solving_methods/blob/main/physics-problems-llm-study-v1.pdf">Read the paper</a>
+        </p>
+      </section>
+
+      <section class="project" aria-labelledby="damage-detected">
+        <span class="project-number">02 / ROBLOX GAME</span>
+        <h2 id="damage-detected">Damage Detected</h2>
+        <dl class="metadata">
+          <div><dt>Created</dt><dd><time datetime="2025-07-11">11 July 2025</time></dd></div>
+          <div><dt>Role</dt><dd>Lead developer</dd></div>
+        </dl>
+        <p>
+          My second Roblox game: a cooperative journey home aboard a spaceship.
+          Enemy ships attack along the way, damaging the left and right guns,
+          navigation system, and turbine area. The crew must repair broken parts
+          and fight off enemies to survive the flight.
+        </p>
+        <p>
+          Players explore and repair the ship in first person. Taking the controls
+          switches to a 2D-style view, where the pilot uses WASD to move
+          the ship and line up shots.
+        </p>
+        <div class="previews">
+          <figure>
+            <a class="image-preview" href="DD3.png" aria-label="Enlarge the spaceship interior screenshot">
+              <img src="DD3.png" alt="First-person view of the spaceship interior and its navigation console showing Earth as the destination" width="1435" height="728" loading="lazy">
+            </a>
+            <figcaption>01. First-person ship interior</figcaption>
+          </figure>
+          <figure>
+            <a class="image-preview" href="DD4.png" aria-label="Enlarge the spaceship combat screenshot">
+              <img src="DD4.png" alt="Spaceship combat with approaching enemies and warnings for a broken coordinator and left gun" width="1437" height="727" loading="lazy">
+            </a>
+            <figcaption>02. Piloting, combat &amp; ship damage</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="project" aria-labelledby="obby">
+        <span class="project-number">03 / ROBLOX GAME</span>
+        <h2 id="obby">Obby but with abilities</h2>
+        <dl class="metadata">
+          <div><dt>Created</dt><dd><time datetime="2023-06-24">24 June 2023</time></dd></div>
+          <div><dt>Role</dt><dd>Lead developer</dd></div>
+        </dl>
+        <p>
+          A Roblox obstacle-course game where choosing the right ability is part of
+          finding your way to the finish. Players select and switch between abilities
+          that change gravity, movement speed, or jump power to get past obstacles.
+        </p>
+        <div class="previews">
+          <figure>
+            <a class="image-preview" href="OBWA1.png" aria-label="Enlarge the speed ability screenshot">
+              <img src="OBWA1.png" alt="A character crossing floating obstacles, with the speed ability icon visible" width="768" height="408" loading="lazy">
+            </a>
+            <figcaption>01. Speed ability on the obstacle course</figcaption>
+          </figure>
+          <figure>
+            <a class="image-preview" href="OBWA2.png" aria-label="Enlarge the jump ability screenshot">
+              <img src="OBWA2.png" alt="A character jumping over red obstacles, with the jump ability icon visible" width="768" height="409" loading="lazy">
+            </a>
+            <figcaption>02. Jump ability in action</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <footer>BOCK134 &middot; Portfolio</footer>
+    </main>
+  </div>
+
+  <dialog class="image-viewer" id="image-viewer" aria-label="Image preview" aria-describedby="viewer-caption">
+    <div class="viewer-toolbar">
+      <a id="viewer-original" href="assets/research-paper.jpg" target="_blank" rel="noopener">Open original image</a>
+      <form method="dialog">
+        <button class="viewer-close" type="submit" autofocus>Close &times;</button>
+      </form>
+    </div>
+    <img class="viewer-image" id="viewer-image" src="assets/research-paper.jpg" alt="">
+    <p class="viewer-caption" id="viewer-caption"></p>
+  </dialog>
+
+  <script>
+    const viewer = document.getElementById('image-viewer');
+    const viewerImage = document.getElementById('viewer-image');
+    const viewerCaption = document.getElementById('viewer-caption');
+    const originalLink = document.getElementById('viewer-original');
+    let activePreview = null;
+
+    document.querySelectorAll('.image-preview').forEach((preview) => {
+      preview.addEventListener('click', (event) => {
+        // Keep ordinary image links available without dialog support or with modifier keys.
+        if (!viewer.showModal || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        const image = preview.querySelector('img');
+        viewerImage.src = image.currentSrc || image.src;
+        viewerImage.alt = image.alt;
+        viewerCaption.textContent = preview.closest('figure').querySelector('figcaption').textContent;
+        originalLink.href = viewerImage.src;
+        activePreview = preview;
+        viewer.showModal();
+        document.body.classList.add('image-open');
+      });
+    });
+
+    viewer.addEventListener('click', (event) => {
+      if (event.target !== viewer) return;
+      const bounds = viewer.getBoundingClientRect();
+      if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) {
+        viewer.close();
+      }
+    });
+
+    viewer.addEventListener('close', () => {
+      document.body.classList.remove('image-open');
+      if (activePreview) activePreview.focus({ preventScroll: true });
+      activePreview = null;
+    });
+  </script>
+</body>
+</html>
