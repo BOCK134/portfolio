@@ -22,10 +22,6 @@ The original problem statements achieved the highest overall numerical accuracy 
 
 The results suggest that additional prompt structure or context does not necessarily improve physics problem solving by language models and that preserving information contained in natural textbook-style problem statements may be important. Scripts and data for this experiment are available in <https://github.com/BOCK134/Physics_problems_solving_methods>.
 
-**Screenshots:**
-
-[![First page of the paper](assets/research-paper.jpg)](assets/research-paper.jpg)
-
 ## 2. Game: Damage Detected
 
 **Platform:** Roblox
