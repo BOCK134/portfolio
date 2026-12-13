@@ -53,3 +53,19 @@ The results suggest that additional prompt structure or context does not necessa
 [![Crossing floating platforms with the speed ability](OBWA1.png)](OBWA1.png)
 
 [![Jumping over obstacles](OBWA2.png)](OBWA2.png)
+
+## 4. Game: Dragon Math
+
+**Platform:** Scratch
+
+**Date:** Created 24 February 2019
+
+**Description:** Choose one of three math problems and type your answer. The dragon cheers if you get it right and gets angry if you get it wrong.
+
+**Screenshots:**
+
+[![The dragon asks what 39 + 16 equals above an empty answer box](PD1.png)](PD1.png)
+
+[![The dragon looks angry as the first problem turns red](PD2.png)](PD2.png)
+
+[![The dragon celebrates with two problems marked green](PD3.png)](PD3.png)
