@@ -54,7 +54,21 @@ The results suggest that additional prompt structure or context does not necessa
 
 [![Jumping over obstacles](OBWA2.png)](OBWA2.png)
 
-## 4. Game: Dragon Math
+## 4. Game: Scary skeleton
+
+**Platform:** Unity
+
+**Date:** Started 14 November 2020, finished 24 February 2021
+
+**Description:** In this offline game, you spawn in a dark forest. A skeleton chases you, and your goal is to survive as long as possible. If the skeleton touches you, the game starts over.
+
+**Screenshots:**
+
+[![A flashlight illuminates the trees in a dark forest](SS1.png)](SS1.png)
+
+[![The skeleton approaches as the forest turns red](SS2.png)](SS2.png)
+
+## 5. Game: Dragon Math
 
 **Platform:** Scratch
 
