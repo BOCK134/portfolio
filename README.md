@@ -4,7 +4,9 @@ Sergei M.
 
 ## 1. Research Paper: "Is there a way to improve language models accuracy in solving physics problems in Russian and English languages?"
 
-**Date:** Started 2 February 2026, published 12 October 2026
+**Date:** Started Feb 2026, published Oct 2026
+
+**Stack:** Python, OpenRouter, Google Colab, NVIDIA Build, Hugging Face, Excel, Google Sheets
 
 **Authors:** Sergei Mironichev, Igor Obolensky (supervisor)
 
@@ -26,7 +28,9 @@ The results suggest that additional prompt structure or context does not necessa
 
 **Platform:** Roblox
 
-**Date:** Started 11 July 2026, published 31 August 2026
+**Date:** Started Jul 2026, published Aug 2026
+
+**Stack:** Roblox, Lua
 
 **Link:** <https://www.roblox.com/games/73781461574129/>
 
@@ -42,7 +46,9 @@ The results suggest that additional prompt structure or context does not necessa
 
 **Platform:** Roblox
 
-**Date:** Started 24 June 2023, published 22 September 2023
+**Date:** Started Jun 2023, published Sep 2023
+
+**Stack:** Roblox, Lua
 
 **Link:** <https://www.roblox.com/games/13848929992/>
 
@@ -58,7 +64,9 @@ The results suggest that additional prompt structure or context does not necessa
 
 **Platform:** Unity
 
-**Date:** Started 14 November 2020, finished 24 February 2021
+**Date:** Started Nov 2020, finished Feb 2021
+
+**Stack:** Unity, C#
 
 **Description:** In this offline game, you spawn in a dark forest. A skeleton chases you, and your goal is to survive as long as possible. If the skeleton touches you, the game starts over.
 
@@ -72,7 +80,13 @@ The results suggest that additional prompt structure or context does not necessa
 
 **Platform:** Scratch
 
-**Date:** Created 24 February 2019
+**Date:** Created Feb 2019
+
+**Stack:** Scratch
+
+**Link:** <https://scratch.mit.edu/projects/260748050/>
+
+**Award:** Digital Wind Russia 2019, 3rd Place.
 
 **Description:** Choose one of three math problems and type your answer. The dragon cheers if you get it right and gets angry if you get it wrong.
 
