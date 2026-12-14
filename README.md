@@ -8,7 +8,7 @@ Sergei M.
 
 **Authors:** Sergei Mironichev, Igor Obolensky (supervisor)
 
-**Paper:** <https://zenodo.org/records/23310919/files/physics-problems-llm-study-v3.pdf>
+**Paper:** <https://zenodo.org/records/23310919>
 
 **GitHub:** <https://github.com/BOCK134/Physics_problems_solving_methods>
 
