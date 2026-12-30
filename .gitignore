@@ -1,5 +1,7 @@
 .DS_Store
 
-# Keep camera originals with location metadata out of the public portfolio.
+# Keep original photos local. Publish only the copies in photos/ without EXIF data.
 /clocks1.jpeg
 /clocks2.jpeg
+/Lighting1.jpeg
+/Lighting2.jpeg

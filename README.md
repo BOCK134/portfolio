@@ -92,7 +92,23 @@ The results suggest that simplified structured statements help large language mo
 
 [![Arduino board and wiring inside the wooden case](photos/clock-inside.jpeg)](photos/clock-inside.jpeg)
 
-## 6. Game: Dragon Math
+## 6. Hardware: RGB Lighting
+
+**Platform:** Arduino
+
+**Date:** Built around Jan 2020
+
+**Stack:** Arduino board, RGB LEDs, push button
+
+**Description:** Press the button on top of the lamp to change the color of the light.
+
+**Photos:**
+
+[![RGB lamp casting blue, green, and pink light across a desk](photos/rgb-light.jpeg)](photos/rgb-light.jpeg)
+
+[![Button on the top panel of the lamp](photos/rgb-button.jpeg)](photos/rgb-button.jpeg)
+
+## 7. Game: Dragon Math
 
 **Platform:** Scratch
 
