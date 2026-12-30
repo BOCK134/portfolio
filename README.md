@@ -4,13 +4,13 @@ Sergei M.
 
 ## 1. Research Paper: "Is there a way to improve language models accuracy in solving physics problems in Russian and English languages?"
 
-**Date:** Started Feb 2026, published Oct 2026
+**Date:** Started Feb 2026, published Oct 2026, updated Dec 2026
 
 **Stack:** Python, OpenRouter, Google Colab, NVIDIA Build, Hugging Face, Excel, Google Sheets
 
 **Authors:** Sergei Mironichev, Igor Obolensky (supervisor)
 
-**Paper:** <https://zenodo.org/records/23310919>
+**Paper:** <https://zenodo.org/records/25341142>
 
 **GitHub:** <https://github.com/BOCK134/Physics_problems_solving_methods>
 
@@ -18,11 +18,11 @@ Sergei M.
 
 **Abstract:** Large language models are increasingly used to solve educational physics problems, but their accuracy remains inconsistent. This study investigates whether prompt formulation can improve the performance of language models on school-level physics problems in Russian and English.
 
-In total 21 language models were tested on 25 problems with 3 different methods: original textbook problem statements, simplified statements written in a structured Given/Find format, and original statements supplemented with solved examples from the same area of physics. Answers were evaluated using numerical results, formulas, and physical units, with numerical accuracy used as the primary performance measure.
+In total 19 language models were included in the final analysis on 25 problems with 3 different methods: original textbook problem statements, simplified statements written in a structured Given/Find format, and original statements supplemented with solved examples from the same area of physics. Answers were evaluated using numerical results, formulas, and physical units, with numerical accuracy used as the primary performance measure.
 
-The original problem statements achieved the highest overall numerical accuracy at 38.7%. Simplifying the statements gave 26.3% accuracy, while adding solved examples resulted in 34.5% accuracy. English-source problems showed higher numerical accuracy than Russian-source problems in all three conditions, but the datasets differed in difficulty, preventing this difference from being attributed to language alone.
+Simplified statements achieved the highest overall numerical accuracy at 56.6%. Original statements gave 53.3% accuracy, while adding solved examples resulted in 52.8% accuracy. English-source problems showed higher numerical accuracy than Russian-source problems in all three conditions, but the datasets may have differed in difficulty, preventing this difference from being attributed to language alone.
 
-The results suggest that additional prompt structure or context does not necessarily improve physics problem solving by language models and that preserving information contained in natural textbook-style problem statements may be important. Scripts and data for this experiment are available in <https://github.com/BOCK134/Physics_problems_solving_methods>.
+The results suggest that simplified structured statements help large language models to achieve highest accuracy whereas additional prompt structure or context does not necessarily improve physics problem solving by language models. Scripts and data for this experiment are available in <https://github.com/BOCK134/Physics_problems_solving_methods>.
 
 ## 2. Game: Damage Detected
 
@@ -76,7 +76,23 @@ The results suggest that additional prompt structure or context does not necessa
 
 [![The skeleton approaches as the forest turns red](SS2.png)](SS2.png)
 
-## 5. Game: Dragon Math
+## 5. Hardware: Wooden Digital Clock
+
+**Platform:** Arduino
+
+**Date:** Built around Feb 2021
+
+**Stack:** Arduino boards, Arduino code, sensors
+
+**Description:** The clock has a wooden case and a two-line display. It shows the current time on the top line and the date below.
+
+**Photos:**
+
+[![Wooden clock showing the time and date on a blue display](photos/clock-front.jpeg)](photos/clock-front.jpeg)
+
+[![Arduino board and wiring inside the wooden case](photos/clock-inside.jpeg)](photos/clock-inside.jpeg)
+
+## 6. Game: Dragon Math
 
 **Platform:** Scratch
 

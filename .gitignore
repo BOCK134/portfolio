@@ -1,1 +1,5 @@
 .DS_Store
+
+# Keep camera originals with location metadata out of the public portfolio.
+/clocks1.jpeg
+/clocks2.jpeg
