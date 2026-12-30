@@ -106,7 +106,7 @@ The results suggest that simplified structured statements help large language mo
 
 [![RGB lamp casting blue, green, and pink light across a desk](photos/rgb-light.jpeg)](photos/rgb-light.jpeg)
 
-[![Button on the top panel of the lamp](photos/rgb-button.jpeg)](photos/rgb-button.jpeg)
+[![Arduino board and wiring inside the RGB lamp](photos/rgb-inside.png)](photos/rgb-inside.png)
 
 ## 7. Game: Dragon Math
 
