@@ -90,6 +90,8 @@ The results suggest that simplified structured statements help large language mo
 
 [![The skeleton approaches as the forest turns red](SS2.png)](SS2.png)
 
+[![C# code for spawning enemies in Scary skeleton](photos/SS3.png)](photos/SS3.png)
+
 ## 5. Hardware: Programmable Digital Clock
 
 **Platform:** Arduino
