@@ -24,6 +24,16 @@ Simplified statements achieved the highest overall numerical accuracy at 56.6%. 
 
 The results suggest that simplified structured statements help large language models to achieve highest accuracy whereas additional prompt structure or context does not necessarily improve physics problem solving by language models. Scripts and data for this experiment are available in <https://github.com/BOCK134/Physics_problems_solving_methods>.
 
+**Screenshots:**
+
+[![Title, authors, and abstract of the physics study](photos/research-abstract.png)](photos/research-abstract.png)
+
+[![Total scores for 19 language models across three prompting methods](photos/research-scores.png)](photos/research-scores.png)
+
+[![Google Colab notebook testing language models on physics problems](photos/research-notebook.png)](photos/research-notebook.png)
+
+[![Spreadsheet of model results by physics topic, numerical answer, units, and formula](photos/research-results.png)](photos/research-results.png)
+
 ## 2. Game: Damage Detected
 
 **Platform:** Roblox
@@ -76,7 +86,7 @@ The results suggest that simplified structured statements help large language mo
 
 [![The skeleton approaches as the forest turns red](SS2.png)](SS2.png)
 
-## 5. Hardware: Wooden Digital Clock
+## 5. Hardware: Programmable Digital Clock
 
 **Platform:** Arduino
 
@@ -92,7 +102,11 @@ The results suggest that simplified structured statements help large language mo
 
 [![Arduino board and wiring inside the wooden case](photos/clock-inside.jpeg)](photos/clock-inside.jpeg)
 
-## 6. Hardware: RGB Lighting
+**Code:**
+
+[![Arduino code for setting the clock’s date and time](photos/clock-code.png)](photos/clock-code.png)
+
+## 6. Hardware: Programmable RGB Lighting
 
 **Platform:** Arduino
 
@@ -107,6 +121,10 @@ The results suggest that simplified structured statements help large language mo
 [![RGB lamp casting blue, green, and pink light across a desk](photos/rgb-light.jpeg)](photos/rgb-light.jpeg)
 
 [![Arduino board and wiring inside the RGB lamp](photos/rgb-inside.png)](photos/rgb-inside.png)
+
+**Code:**
+
+[![Arduino code for changing the RGB light mode with a button](photos/rgb-code.png)](photos/rgb-code.png)
 
 ## 7. Game: Dragon Math
 

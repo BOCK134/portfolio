@@ -1,7 +1,13 @@
 .DS_Store
 
-# Keep original photos local. Publish only the copies in photos/ without EXIF data.
+# Keep original photos and screenshots local. Publish only the copies in photos/ without EXIF data.
 /clocks1.jpeg
 /clocks2.jpeg
 /Lighting1.jpeg
 /Lighting2.png
+/clocks3.png
+/Lighting3.png
+/Research1.png
+/Resrach2.png
+/Research3.png
+/Research4.png
