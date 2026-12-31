@@ -52,6 +52,8 @@ The results suggest that simplified structured statements help large language mo
 
 [![Pilot’s view during an attack](DD4.png)](DD4.png)
 
+[![Roblox Studio showing the spaceship and enemy movement script in Damage Detected](photos/DD5.png)](photos/DD5.png)
+
 ## 3. Game: Obby but with abilities
 
 **Platform:** Roblox
@@ -69,6 +71,8 @@ The results suggest that simplified structured statements help large language mo
 [![Crossing floating platforms with the speed ability](OBWA1.png)](OBWA1.png)
 
 [![Jumping over obstacles](OBWA2.png)](OBWA2.png)
+
+[![Roblox Studio showing the obstacle course and ability button script in Obby but with abilities](photos/OBWA4.png)](photos/OBWA4.png)
 
 ## 4. Game: Scary skeleton
 
